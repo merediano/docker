@@ -1,0 +1,14 @@
+C:\soft\repo\docker\App\bin\Debug\net9.0\DotNet.Docker.exe
+C:\soft\repo\docker\App\bin\Debug\net9.0\DotNet.Docker.deps.json
+C:\soft\repo\docker\App\bin\Debug\net9.0\DotNet.Docker.runtimeconfig.json
+C:\soft\repo\docker\App\bin\Debug\net9.0\DotNet.Docker.dll
+C:\soft\repo\docker\App\bin\Debug\net9.0\DotNet.Docker.pdb
+C:\soft\repo\docker\App\obj\Debug\net9.0\DotNet.Docker.GeneratedMSBuildEditorConfig.editorconfig
+C:\soft\repo\docker\App\obj\Debug\net9.0\DotNet.Docker.AssemblyInfoInputs.cache
+C:\soft\repo\docker\App\obj\Debug\net9.0\DotNet.Docker.AssemblyInfo.cs
+C:\soft\repo\docker\App\obj\Debug\net9.0\DotNet.Docker.csproj.CoreCompileInputs.cache
+C:\soft\repo\docker\App\obj\Debug\net9.0\DotNet.Docker.dll
+C:\soft\repo\docker\App\obj\Debug\net9.0\refint\DotNet.Docker.dll
+C:\soft\repo\docker\App\obj\Debug\net9.0\DotNet.Docker.pdb
+C:\soft\repo\docker\App\obj\Debug\net9.0\DotNet.Docker.genruntimeconfig.cache
+C:\soft\repo\docker\App\obj\Debug\net9.0\ref\DotNet.Docker.dll
