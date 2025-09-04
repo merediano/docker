@@ -1,0 +1,8 @@
+FROM python:latest
+
+LABEL version="0.0.1"
+LABEL maintainer="merediano+learn@outlook.com"
+
+ADD diamond.py /
+
+CMD [ "python", "./diamond.py" ]
